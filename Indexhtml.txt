@@ -1,0 +1,162 @@
+<!DOCTYPE html><html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FarmLtda - Farmácia Online</title><style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:#f8f9fb;
+color:#222;
+}
+
+header{
+background:linear-gradient(135deg,#0f8f44,#0d4ea6);
+padding:20px;
+text-align:center;
+color:white;
+}
+
+.logo{
+max-width:220px;
+margin-bottom:10px;
+}
+
+.hero{
+padding:60px 20px;
+text-align:center;
+background:white;
+}
+
+.hero h1{
+font-size:42px;
+margin-bottom:15px;
+}
+
+.hero p{
+font-size:18px;
+margin-bottom:25px;
+}
+
+.btn{
+display:inline-block;
+background:#25D366;
+color:white;
+padding:15px 30px;
+text-decoration:none;
+border-radius:50px;
+font-weight:bold;
+}
+
+.produtos{
+padding:50px 20px;
+}
+
+.produtos h2{
+text-align:center;
+margin-bottom:30px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:15px;
+box-shadow:0 3px 12px rgba(0,0,0,0.1);
+text-align:center;
+}
+
+.card img{
+width:100%;
+height:180px;
+object-fit:cover;
+border-radius:10px;
+}
+
+.card h3{
+margin:15px 0;
+}
+
+.preco{
+color:#0f8f44;
+font-size:24px;
+font-weight:bold;
+margin-bottom:15px;
+}
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:25px;
+margin-top:50px;
+}
+
+.whatsapp-fixo{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+padding:15px 20px;
+border-radius:50px;
+text-decoration:none;
+color:white;
+font-weight:bold;
+}
+</style></head><body><header>
+<h1>FarmLtda</h1>
+<p>Farmácia Online • Rio de Janeiro</p>
+</header><section class="hero">
+<h1>Promoções Todos os Dias</h1>
+<p>Fraldas, higiene, vitaminas, perfumaria e muito mais.</p><a class="btn"
+href="https://wa.me/5521971036559?text=Olá%20vi%20o%20site%20da%20FarmLtda%20e%20gostaria%20de%20fazer%20um%20pedido">
+Comprar pelo WhatsApp
+</a>
+
+</section><section class="produtos"><h2>Produtos em Destaque</h2><div class="grid"><div class="card">
+<h3>Fraldas Pampers</h3>
+<p class="preco">Promoção</p>
+<a class="btn" href="https://wa.me/5521971036559">Comprar</a>
+</div><div class="card">
+<h3>Fraldas Huggies</h3>
+<p class="preco">Promoção</p>
+<a class="btn" href="https://wa.me/5521971036559">Comprar</a>
+</div><div class="card">
+<h3>Lenços Umedecidos</h3>
+<p class="preco">Promoção</p>
+<a class="btn" href="https://wa.me/5521971036559">Comprar</a>
+</div><div class="card">
+<h3>Vitaminas</h3>
+<p class="preco">Promoção</p>
+<a class="btn" href="https://wa.me/5521971036559">Comprar</a>
+</div><div class="card">
+<h3>Perfumaria</h3>
+<p class="preco">Promoção</p>
+<a class="btn" href="https://wa.me/5521971036559">Comprar</a>
+</div><div class="card">
+<h3>Cuidados Pessoais</h3>
+<p class="preco">Promoção</p>
+<a class="btn" href="https://wa.me/5521971036559">Comprar</a>
+</div></div></section><footer>
+<p><strong>FarmLtda</strong></p>
+<p>Paulo de Oliveira</p>
+<p>CNPJ: 51.567.496/0001-10</p>
+<p>Pagamentos via PIX e Cartão</p>
+<p>Rio de Janeiro - RJ</p>
+</footer><a class="whatsapp-fixo"
+href="https://wa.me/5521971036559">
+WhatsApp
+</a>
+
+</body>
+</html>
